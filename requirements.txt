@@ -1,0 +1,5 @@
+python-dotenv 
+mistralai 
+pillow 
+crewai 
+google-generativeai
